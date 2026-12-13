@@ -550,10 +550,10 @@ function p.renderStartBoxLinks(data)
 		local viewLink = makeWikilink(docTitle.prefixedText, data.viewLinkDisplay)
 		local editLink = makeWikilink("Special:EditPage/" .. docTitle.prefixedText, data.editLinkDisplay)
 		local historyLink = makeWikilink("Special:PageHistory/" .. docTitle.prefixedText, data.historyLinkDisplay)
-		return "&#91;" .. viewLink .. "&#93; &#91;" .. editLink .. "&#93; &#91;" .. historyLink .. "&#93; &#91;" .. purgeLink .. "&#93;"
+		return viewLink .. editLink .. historyLink .. purgeLink
 	else
 		local createLink = makeUrlLink(docTitle:canonicalUrl{action = 'edit', preload = data.preload}, data.createLinkDisplay)
-		return  "&#91;" .. createLink .. "&#93; &#91;" .. purgeLink .. "&#93;"
+		return createLink .. purgeLink
 	end
 	return ret
 end
@@ -978,3 +978,4 @@ function p.addTrackingCategories(env)
 end
 
 return p
+
