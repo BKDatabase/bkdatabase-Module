@@ -41,7 +41,7 @@ function p.author(frame)
   local sname = nil                                             -- search name (default: current page name)
   local sopt = nil                                              -- search options (default: nil)
   byabout = "Works by or about"
-  tagline = "at the [[Internet Archive]]"
+  tagline = "at the [[w:Internet Archive|Internet Archive]]"
   urlhead = "https://archive.org/search.php?query="
   mydate = ""                                                   -- birth-death date
                                                  
